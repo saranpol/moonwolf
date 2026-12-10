@@ -1,0 +1,11 @@
+{
+  "name": "Moonwolf · หมาป่าคืนจันทร์",
+  "short_name": "Moonwolf",
+  "description": "Thai-voice party game narrator for werewolf and spy hunt games",
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "background_color": "#0b111e",
+  "theme_color": "#101827",
+  "lang": "th",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

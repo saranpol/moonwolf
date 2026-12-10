@@ -1,0 +1,200 @@
+{
+  "_note": "Narration script. One key = one pre-rendered clip per mood per language. Names never go in audio; the screen shows them. Keep Thai numbers spelled out.",
+  "moods": {
+    "spooky": {"th_name": "ลุงเล่าผี", "en_name": "The Storyteller", "voice_th": "Algenib", "voice_en": "Algenib", "rate": 0.9, "free": true},
+    "host":   {"th_name": "พี่ป่วน", "en_name": "The Party Host", "voice_th": "Fenrir", "voice_en": "Fenrir", "rate": 1.04, "free": false},
+    "queen":  {"th_name": "นางพญาจันทรา", "en_name": "The Moon Queen", "voice_th": "Gacrux", "voice_en": "Gacrux", "rate": 0.94, "free": false}
+  },
+  "lines": {
+    "deal_start": {
+      "spooky": {"th": "ส่งโทรศัพท์ไปทีละคน... เปิดดูบทของตัวเอง อย่าให้ใครเห็น... แล้วส่งต่อ", "en": "Pass the phone around, one by one. Look at your role... let no one see it... then pass it on."},
+      "host":   {"th": "โอเคแก๊ง ส่งโทรศัพท์วนไปทีละคนนะ ดูบทตัวเองเงียบๆ ห้ามทำหน้าเหวอ!", "en": "Okay gang, pass the phone around. Check your role quietly. And no shocked faces!"},
+      "queen":  {"th": "ชาวหมู่บ้านทั้งหลาย จงรับชะตาของตนทีละคน และเก็บมันไว้เป็นความลับ", "en": "People of the village, receive your fate one by one, and keep it secret."}
+    },
+    "ww_intro": {
+      "spooky": {"th": "ทุกคนรู้บทของตัวเองแล้ว... หมู่บ้านเล็กๆ ริมป่าแห่งนี้ ดูสงบดี... แต่คืนนี้ พระจันทร์เต็มดวง... และมีบางคนในวงนี้ ไม่ใช่คน", "en": "Everyone knows their role. This little village by the forest looks peaceful... but tonight the moon is full... and someone at this table is not human."},
+      "host":   {"th": "เอาล่ะ ทุกคนได้บทแล้ว! ในวงนี้มีหมาป่าแฝงตัวอยู่ ใครหน้านิ่งที่สุด น่าสงสัยที่สุดนะบอกเลย", "en": "Alright, everyone has a role! There are wolves hiding among us. Whoever has the straightest face... is the most suspicious."},
+      "queen":  {"th": "จงฟังให้ดี หมู่บ้านแห่งนี้ถูกสาปใต้แสงจันทร์ หมาป่าซ่อนตัวอยู่ในหมู่พวกเจ้า จงหามันให้พบ ก่อนที่มันจะพบเจ้า", "en": "Hear me. This village lies under the curse of the moon. Wolves hide among you. Find them... before they find you."}
+    },
+    "night_first": {
+      "spooky": {"th": "ตะวันลับฟ้าแล้ว... ทุกคน หลับตาลง... ก้มหน้า... แล้วฟังเสียงป่า", "en": "The sun has set... Everyone, close your eyes... bow your heads... and listen to the forest."},
+      "host":   {"th": "คืนแรกมาแล้ว! ทุกคนหลับตาจ้า ใครแอบมองโดนปรับเป็นคนล้างจานนะ", "en": "First night! Everybody close your eyes. Anyone who peeks is doing the dishes."},
+      "queen":  {"th": "ราตรีแรกมาเยือน จงหลับตาลงทุกคน และอย่าได้ลืมตา จนกว่าข้าจะเรียก", "en": "The first night falls. Close your eyes, all of you, and do not open them until I call."}
+    },
+    "night_again": {
+      "spooky": {"th": "ความมืดกลับมาอีกครั้ง... หลับตาลง... คืนนี้ จะเป็นใครกันนะ", "en": "Darkness returns... Close your eyes... I wonder who it will be tonight."},
+      "host":   {"th": "ค่ำแล้วจ้า หลับตาได้ ใครยังรอดอยู่ก็ภาวนาไว้นะ", "en": "Night again! Eyes closed. If you're still alive, start praying."},
+      "queen":  {"th": "จันทราขึ้นอีกครา จงหลับตาลง และภาวนาให้ได้เห็นรุ่งอรุณ", "en": "The moon rises once more. Close your eyes, and pray you see the dawn."}
+    },
+    "cupid_wake": {
+      "spooky": {"th": "แม่สื่อ... ลืมตาขึ้น... เลือกสองคนบนจอ ที่โชคชะตาจะผูกไว้ด้วยกัน", "en": "Matchmaker... open your eyes. Choose two people on the screen whose fates will be tied together."},
+      "host":   {"th": "แม่สื่อ ตื่นได้! จับคู่สองคนบนจอเลย จะคู่จิ้นหรือคู่กัดก็ได้", "en": "Matchmaker, wake up! Pair two people on the screen. Sweethearts or sworn enemies, your call."},
+      "queen":  {"th": "แม่สื่อ จงลืมตา และผูกด้ายแดงให้สองดวงใจบนจอ", "en": "Matchmaker, open your eyes, and tie the red thread between two hearts on the screen."}
+    },
+    "cupid_sleep": {
+      "spooky": {"th": "แม่สื่อ... แตะไหล่สองคนนั้นเบาๆ... แล้วหลับตาลง", "en": "Matchmaker... gently tap those two on the shoulder... then close your eyes."},
+      "host":   {"th": "แม่สื่อ ไปแตะไหล่คู่รักสองคนนั้นเบาๆ แล้วกลับมาหลับได้", "en": "Matchmaker, tap both lovebirds on the shoulder, softly, then back to sleep."},
+      "queen":  {"th": "แม่สื่อ จงแตะไหล่ผู้ถูกเลือกทั้งสอง แล้วหลับตาลง", "en": "Matchmaker, touch the shoulders of the chosen two, then close your eyes."}
+    },
+    "lovers_wake": {
+      "spooky": {"th": "ใครที่ถูกแตะไหล่... ลืมตา... ดูจอ... นั่นคือคนที่หัวใจคุณผูกไว้ ถ้าคนหนึ่งตาย อีกคนก็อยู่ไม่ได้", "en": "If your shoulder was tapped... open your eyes... look at the screen. Your hearts are bound. If one dies, so does the other."},
+      "host":   {"th": "ใครโดนแตะไหล่ ลืมตาดูจอ นี่คือแฟนของคุณ! ตายตามกันนะ หวานเว่อร์", "en": "Shoulder tapped? Open your eyes and look at the screen. Meet your soulmate! If one goes, you both go. So sweet."},
+      "queen":  {"th": "ผู้ถูกแตะไหล่ทั้งสอง จงลืมตามองจอ ชีวิตของเจ้าทั้งสองบัดนี้เป็นหนึ่งเดียว", "en": "The two who were touched, open your eyes and look at the screen. Your lives are now one."}
+    },
+    "lovers_sleep": {
+      "spooky": {"th": "คู่รัก... หลับตาลง", "en": "Lovers... close your eyes."},
+      "host":   {"th": "โอเค คู่รักหลับตาได้ ห้ามจับมือกันนะ", "en": "Okay lovebirds, eyes closed. No hand-holding."},
+      "queen":  {"th": "คู่รัก จงหลับตาลง", "en": "Lovers, close your eyes."}
+    },
+    "wolves_wake": {
+      "spooky": {"th": "หมาป่า... ลืมตาขึ้น... มองหน้าพวกของเจ้าให้ดี... แล้วชี้เหยื่อของคืนนี้ บนจอ", "en": "Wolves... open your eyes... look at your pack... and choose tonight's prey on the screen."},
+      "host":   {"th": "หมาป่า ตื่น! ทักทายเพื่อนร่วมแก๊งด้วยสายตา แล้วเลือกเหยื่อบนจอเลย", "en": "Wolves, wake up! Greet your pack with your eyes, then pick a victim on the screen."},
+      "queen":  {"th": "เหล่าหมาป่า จงลืมตา รู้จักพวกพ้องของเจ้า แล้วเลือกเหยื่อแห่งราตรีนี้บนจอ", "en": "Wolves, open your eyes. Know your kin, and choose the night's prey on the screen."}
+    },
+    "wolves_sleep": {
+      "spooky": {"th": "หมาป่า... หลับตาลง... เขี้ยวของเจ้า ได้ลิ้มรสแล้ว", "en": "Wolves... close your eyes. Your fangs have had their taste."},
+      "host":   {"th": "เรียบร้อย หมาป่าหลับตาได้ เช็ดปากด้วยนะ", "en": "Done. Wolves, eyes closed. And wipe your mouths."},
+      "queen":  {"th": "หมาป่า จงหลับตาลง และซ่อนเขี้ยวไว้ใต้รอยยิ้ม", "en": "Wolves, close your eyes, and hide your fangs behind a smile."}
+    },
+    "seer_wake": {
+      "spooky": {"th": "หมอดู... ลืมตา... แตะชื่อใครสักคนบนจอ... แล้วดวงดาวจะบอกว่า เขาเป็นหมาป่าหรือไม่", "en": "Seer... open your eyes. Touch a name on the screen, and the stars will tell you if they are a wolf."},
+      "host":   {"th": "หมอดู ตื่นจ้า! เลือกคนที่สงสัยบนจอ แล้วดูว่าใช่หมาป่ามั้ย อย่าเพิ่งหลุดหัวเราะนะ", "en": "Seer, wake up! Pick your suspect on the screen and see if they're a wolf. Try not to laugh."},
+      "queen":  {"th": "หมอดู จงลืมตา เลือกผู้หนึ่งบนจอ และความจริงจะปรากฏแก่เจ้า", "en": "Seer, open your eyes. Choose one soul on the screen, and the truth shall be shown to you."}
+    },
+    "seer_sleep": {
+      "spooky": {"th": "หมอดู... เก็บความลับไว้... แล้วหลับตาลง", "en": "Seer... keep the secret... and close your eyes."},
+      "host":   {"th": "หมอดู หลับตาได้ จำไว้ในใจ อย่าเพิ่งเผาตัวเองนะ", "en": "Seer, eyes closed. Remember it, but don't blow your cover."},
+      "queen":  {"th": "หมอดู จงจดจำสิ่งที่เห็น แล้วหลับตาลง", "en": "Seer, remember what you saw, and close your eyes."}
+    },
+    "doctor_wake": {
+      "spooky": {"th": "หมอยา... ลืมตา... คืนนี้ เจ้าจะปกป้องใคร แตะชื่อบนจอ", "en": "Healer... open your eyes. Whom will you protect tonight? Touch a name on the screen."},
+      "host":   {"th": "หมอยา ตื่นได้! เลือกคนที่จะเฝ้าไข้คืนนี้ จะเลือกตัวเองก็ไม่ว่ากัน", "en": "Healer, wake up! Pick who you're protecting tonight. Picking yourself is allowed. We won't judge."},
+      "queen":  {"th": "หมอยา จงลืมตา และเลือกผู้ที่เจ้าจะปกป้องในราตรีนี้", "en": "Healer, open your eyes, and choose the one you shall shield tonight."}
+    },
+    "doctor_sleep": {
+      "spooky": {"th": "หมอยา... หลับตาลง", "en": "Healer... close your eyes."},
+      "host":   {"th": "หมอยา หลับตาได้จ้า", "en": "Healer, back to sleep."},
+      "queen":  {"th": "หมอยา จงหลับตาลง", "en": "Healer, close your eyes."}
+    },
+    "witch_wake": {
+      "spooky": {"th": "แม่มด... ลืมตา... ดูจอ ว่าคืนนี้ใครถูกทำร้าย... เจ้ามียาชุบชีวิตหนึ่งขวด และยาพิษหนึ่งขวด", "en": "Witch... open your eyes. See who was attacked tonight. You have one potion of life, and one of poison."},
+      "host":   {"th": "แม่มด ตื่น! ดูจอว่าใครโดนกัด จะช่วยหรือจะซ้ำ เลือกเลย ยาแต่ละขวดใช้ได้ครั้งเดียวนะ", "en": "Witch, wake up! See who got bitten. Save them, or poison someone? Each bottle works only once."},
+      "queen":  {"th": "แม่มด จงลืมตา ชะตาของราตรีนี้อยู่บนจอ เจ้าจะชุบชีวิต หรือจะมอบความตาย", "en": "Witch, open your eyes. Tonight's fate is on the screen. Will you give life, or give death?"}
+    },
+    "witch_sleep": {
+      "spooky": {"th": "แม่มด... หลับตาลง", "en": "Witch... close your eyes."},
+      "host":   {"th": "แม่มด เก็บขวดยา แล้วหลับตาได้", "en": "Witch, put the bottles away. Eyes closed."},
+      "queen":  {"th": "แม่มด จงหลับตาลง", "en": "Witch, close your eyes."}
+    },
+    "day_start": {
+      "spooky": {"th": "ไก่ขันแล้ว... ฟ้าสาง... ทุกคน ลืมตาขึ้นช้าๆ... แล้วมองไปรอบวง", "en": "The rooster crows... dawn breaks... Everyone, slowly open your eyes, and look around the table."},
+      "host":   {"th": "อรุณสวัสดิ์ทุกคน! ลืมตาได้ เช็คกันหน่อยว่าใครยังอยู่ครบ", "en": "Good morning, everyone! Eyes open. Let's see who's still with us."},
+      "queen":  {"th": "รุ่งอรุณมาเยือน จงลืมตาขึ้น ชาวหมู่บ้าน และดูว่าราตรีพรากสิ่งใดไป", "en": "Dawn has come. Open your eyes, villagers, and see what the night has taken."}
+    },
+    "death_none": {
+      "spooky": {"th": "แปลก... เมื่อคืน ไม่มีใครตาย... แต่หมาป่า ยังอยู่ในหมู่พวกเรา", "en": "Strange... no one died last night. But the wolves are still among us."},
+      "host":   {"th": "ว้าว! เมื่อคืนรอดกันหมด ใครแอบช่วยไว้แน่ๆ เลย", "en": "Wow! Everyone survived the night. Someone clearly saved the day."},
+      "queen":  {"th": "ปาฏิหาริย์ ราตรีนี้ไม่มีผู้ใดสิ้นชีวิต", "en": "A miracle. No one perished this night."}
+    },
+    "death_one": {
+      "spooky": {"th": "เมื่อคืนนี้... มีคนหนึ่ง... ไม่ได้ตื่นขึ้นมาอีกเลย", "en": "Last night... one of us... never woke up."},
+      "host":   {"th": "ข่าวร้ายจ้า เมื่อคืนมีคนโดนไปหนึ่ง ดูชื่อบนจอ แล้วไว้อาลัยสามวิ", "en": "Bad news. We lost one last night. Check the screen, and three seconds of silence, please."},
+      "queen":  {"th": "ราตรีได้พรากชีวิตไปหนึ่งดวง จงดูนามของผู้จากไปบนจอ", "en": "The night has claimed one life. See the name of the fallen on the screen."}
+    },
+    "death_many": {
+      "spooky": {"th": "คืนนี้นองเลือด... มีมากกว่าหนึ่งคน ที่ไม่ได้กลับมา", "en": "A bloody night... more than one of us did not come back."},
+      "host":   {"th": "โอ้โห เมื่อคืนดุเดือด โดนไปหลายคนเลย ดูชื่อบนจอ", "en": "Whoa, wild night! We lost more than one. Names are on the screen."},
+      "queen":  {"th": "ราตรีนี้โหดร้ายนัก หลายชีวิตต้องจากไป", "en": "A cruel night. Many lives were lost."}
+    },
+    "lovers_grief": {
+      "spooky": {"th": "และเมื่อคนรักจากไป... อีกคนก็ขาดใจตามไป", "en": "And when one lover fell... the other's heart broke, and followed."},
+      "host":   {"th": "โอ๊ย ดราม่า! แฟนตาย อีกคนเลยตรอมใจตายตาม", "en": "Oh, the drama! One lover died, so the other died of a broken heart."},
+      "queen":  {"th": "ด้ายแดงขาดลง ดวงใจอีกดวงจึงดับตาม", "en": "The red thread is cut, and the other heart fades with it."}
+    },
+    "hunter_shot": {
+      "spooky": {"th": "นายพรานล้มลง... แต่ยังมีกระสุนนัดสุดท้าย... เลือกบนจอ ว่าจะพาใครไปด้วย", "en": "The hunter falls... but one last shot remains. Choose on the screen who goes down with you."},
+      "host":   {"th": "นายพรานไม่ยอมไปคนเดียว! ยิงนัดสุดท้าย เลือกบนจอเลยว่าจะพาใครไปด้วย", "en": "The hunter won't go alone! One last shot. Pick on the screen who you're taking with you."},
+      "queen":  {"th": "นายพรานผู้กล้า ก่อนสิ้นลม จงเลือกผู้ที่จะต้องจากไปพร้อมเจ้า", "en": "Brave hunter, before your last breath, choose who falls with you."}
+    },
+    "discuss_start": {
+      "spooky": {"th": "ถึงเวลาถกเถียง... ใครพูดมาก ใครเงียบผิดปกติ... จับตาดูให้ดี", "en": "Time to talk. Who talks too much? Who is strangely quiet? Watch closely."},
+      "host":   {"th": "เปิดเวทีเถียง! ใครน่าสงสัย ชี้ได้เลย เวลาเดินแล้วนะ", "en": "The floor is open! Point fingers. The clock is ticking."},
+      "queen":  {"th": "จงหารือกัน ชาวหมู่บ้าน และค้นหาหมาป่าในคราบมนุษย์", "en": "Deliberate, villagers, and find the wolf in human skin."}
+    },
+    "time_30": {
+      "spooky": {"th": "เหลือเวลาอีก... สามสิบวินาที", "en": "Thirty seconds... remain."},
+      "host":   {"th": "สามสิบวิสุดท้าย! รีบสรุป!", "en": "Last thirty seconds! Wrap it up!"},
+      "queen":  {"th": "เหลือเวลาอีกสามสิบวินาที", "en": "Thirty seconds remain."}
+    },
+    "time_up": {
+      "spooky": {"th": "หมดเวลา", "en": "Time is up."},
+      "host":   {"th": "หมดเวลาจ้า!", "en": "Time's up!"},
+      "queen":  {"th": "หมดเวลาแล้ว", "en": "Your time is up."}
+    },
+    "vote_start": {
+      "spooky": {"th": "ได้เวลาตัดสิน... นับหนึ่ง สอง สาม... แล้วชี้ไปที่คนที่คุณสงสัย", "en": "Time to decide. On three, point at the one you suspect. One... two... three."},
+      "host":   {"th": "โหวตจ้า! นับสาม แล้วชี้พร้อมกัน หนึ่ง สอง สาม!", "en": "Voting time! Point together on three. One, two, three!"},
+      "queen":  {"th": "ถึงเวลาพิพากษา จงชี้ไปยังผู้ที่เจ้าสงสัยพร้อมกัน", "en": "The hour of judgement. All of you, point at the one you suspect."}
+    },
+    "vote_result": {
+      "spooky": {"th": "หมู่บ้านตัดสินแล้ว... คนนี้ ต้องออกจากหมู่บ้าน... มาดูกันว่า เขาคือใครกันแน่", "en": "The village has decided. This one must leave. Let's see who they really were."},
+      "host":   {"th": "ผลโหวตออกแล้ว! บ๊ายบาย! มาดูกันว่าเป็นหมาป่าจริงมั้ย", "en": "The votes are in! Bye-bye! Let's see if they really were a wolf."},
+      "queen":  {"th": "คำพิพากษาสิ้นสุด ผู้นี้ต้องถูกขับออกจากหมู่บ้าน จงเปิดเผยตัวตนที่แท้จริง", "en": "Judgement is passed. This one is cast out. Let the truth be revealed."}
+    },
+    "vote_tie": {
+      "spooky": {"th": "เสียงแตก... วันนี้ ไม่มีใครถูกขับไล่... และความมืด กำลังจะกลับมา", "en": "The village is divided. No one is cast out today... and the dark is coming back."},
+      "host":   {"th": "เสียงเท่ากัน! รอดไปอีกวัน เอาไว้ค่อยว่ากันคืนนี้", "en": "It's a tie! Everyone lives another day. We'll sort it out tonight."},
+      "queen":  {"th": "เสียงยังแตกแยก วันนี้จึงไม่มีผู้ใดถูกขับไล่", "en": "The village is divided. No one is cast out today."}
+    },
+    "tanner_win": {
+      "spooky": {"th": "ช้าก่อน... คนที่พวกคุณไล่ออกไป คือตัวป่วน... เขาอยากโดนไล่ตั้งแต่แรก... ตัวป่วนชนะ", "en": "Wait... the one you cast out was the Troublemaker. That's exactly what they wanted. The Troublemaker wins."},
+      "host":   {"th": "ฮ่าๆๆ โดนหลอก! นั่นคือตัวป่วน เขาอยากโดนโหวตออกอยู่แล้ว ตัวป่วนชนะไปเลย!", "en": "Ha! You got played! That was the Troublemaker, and getting voted out was the plan. Troublemaker wins!"},
+      "queen":  {"th": "ผู้ถูกขับไล่คือตัวป่วน และนั่นคือชัยชนะของเขา", "en": "The outcast was the Troublemaker, and that is their victory."}
+    },
+    "wolves_win": {
+      "spooky": {"th": "ไม่เหลือใครต้านทานได้อีกแล้ว... เสียงหอนดังไปทั่วป่า... หมาป่าชนะ", "en": "No one is left to stand against them. Howls fill the forest. The wolves win."},
+      "host":   {"th": "จบเกม! หมาป่าครองหมู่บ้าน! เฉลยบทกันได้เลย ใครโกหกเก่งสุด", "en": "Game over! The wolves rule the village! Reveal your roles. Who was the best liar?"},
+      "queen":  {"th": "หมู่บ้านล่มสลาย เหล่าหมาป่าคือผู้ชนะในราตรีนี้", "en": "The village has fallen. The wolves are victorious."}
+    },
+    "village_win": {
+      "spooky": {"th": "หมาป่าตัวสุดท้าย... ถูกพบแล้ว... ดวงอาทิตย์ขึ้นอย่างสงบ... ชาวบ้านชนะ", "en": "The last wolf has been found. The sun rises in peace. The village wins."},
+      "host":   {"th": "เย้! จับหมาป่าได้หมดแล้ว ชาวบ้านชนะ! ปรบมือให้ตัวเองหน่อย", "en": "Yes! Every wolf is caught. The village wins! Give yourselves a round of applause."},
+      "queen":  {"th": "คำสาปถูกทำลาย หมู่บ้านรอดพ้น ชาวบ้านคือผู้ชนะ", "en": "The curse is broken. The village is saved. The villagers win."}
+    },
+    "spy_intro": {
+      "spooky": {"th": "ทุกคนจะเห็นคำเดียวกัน... ยกเว้นสายลับ... ส่งโทรศัพท์ไปทีละคน แล้วจำคำของคุณไว้", "en": "Everyone will see the same word... except the spy. Pass the phone around, and remember your word."},
+      "host":   {"th": "เกมหาสายลับ! ทุกคนได้คำเดียวกัน ยกเว้นสายลับที่ไม่รู้อะไรเลย ส่งโทรศัพท์วนดูคำได้เลย", "en": "Spy hunt! Everyone gets the same word, except the spy, who knows nothing. Pass the phone and check your word."},
+      "queen":  {"th": "คำลับหนึ่งคำ ถูกมอบให้ทุกคน ยกเว้นผู้ทรยศ จงรับคำของเจ้าทีละคน", "en": "One secret word for everyone, except the traitor. Receive your word, one by one."}
+    },
+    "spy_clues": {
+      "spooky": {"th": "เริ่มจากคนที่ชื่ออยู่บนจอ... พูดคำใบ้คนละหนึ่งคำ... อย่าบอกง่ายเกินไป... สายลับกำลังฟังอยู่", "en": "Start with the name on the screen. One clue word each. Don't make it too easy... the spy is listening."},
+      "host":   {"th": "ไล่ให้คำใบ้คนละคำ เริ่มจากชื่อบนจอ ใบ้ให้พวกเรารู้ แต่อย่าให้สายลับเดาได้นะ", "en": "One clue word each, starting with the name on the screen. Tell your team, but don't tip off the spy."},
+      "queen":  {"th": "จงเอ่ยคำใบ้คนละหนึ่งคำ เริ่มจากผู้มีนามบนจอ ระวังไว้ สายลับฟังทุกถ้อยคำ", "en": "Speak one clue each, beginning with the name on the screen. Beware, the spy hears every word."}
+    },
+    "spy_vote": {
+      "spooky": {"th": "ใครคือสายลับ... นับสาม แล้วชี้พร้อมกัน... หนึ่ง... สอง... สาม", "en": "Who is the spy? Point together on three. One... two... three."},
+      "host":   {"th": "จับสายลับ! นับสามแล้วชี้ หนึ่ง สอง สาม!", "en": "Catch the spy! Point on three. One, two, three!"},
+      "queen":  {"th": "จงชี้ไปยังผู้ที่เจ้าเชื่อว่าเป็นสายลับ", "en": "Point at the one you believe is the spy."}
+    },
+    "spy_caught": {
+      "spooky": {"th": "จับได้แล้ว... แต่สายลับยังมีโอกาสสุดท้าย... ถ้าทายคำลับถูก สายลับชนะ", "en": "Caught... but the spy has one last chance. Guess the secret word, and the spy wins."},
+      "host":   {"th": "โป๊ะเชะ! จับได้! แต่เดี๋ยวก่อน สายลับมีสิทธิ์ทายคำหนึ่งครั้ง ถ้าทายถูก พลิกชนะเลยนะ", "en": "Gotcha! But wait, the spy gets one guess at the word. Guess right, and the spy steals the win."},
+      "queen":  {"th": "สายลับถูกเปิดโปง แต่ยังมีโอกาสหนึ่งครั้ง จงทายคำลับ", "en": "The spy is unmasked, yet one chance remains. Name the secret word."}
+    },
+    "spy_escaped": {
+      "spooky": {"th": "ผิดคน... สายลับตัวจริง ยังนั่งยิ้มอยู่ในวง... สายลับชนะ", "en": "Wrong one... the real spy is still sitting there, smiling. The spy wins."},
+      "host":   {"th": "ผิดคนจ้า! สายลับตัวจริงหลบรอดไปได้ สายลับชนะ!", "en": "Wrong person! The real spy slipped away. The spy wins!"},
+      "queen":  {"th": "พวกเจ้าเลือกผิด สายลับลอยนวล และคือผู้ชนะ", "en": "You chose wrongly. The spy walks free, and wins."}
+    },
+    "spy_guess_right": {
+      "spooky": {"th": "ทายถูก... สายลับรู้มาตลอด... สายลับชนะ", "en": "Correct... the spy knew all along. The spy wins."},
+      "host":   {"th": "ทายถูก! เก่งเกิน สายลับชนะไปเลย!", "en": "Correct! Too good. The spy wins!"},
+      "queen":  {"th": "คำทายถูกต้อง ชัยชนะเป็นของสายลับ", "en": "The guess is true. Victory belongs to the spy."}
+    },
+    "spy_guess_wrong": {
+      "spooky": {"th": "ผิด... ความลับยังปลอดภัย... ทุกคนชนะ", "en": "Wrong. The secret is safe. Everyone else wins."},
+      "host":   {"th": "ผิดจ้า! พวกเราชนะ!", "en": "Nope! We win!"},
+      "queen":  {"th": "คำทายผิดพลาด ผู้ภักดีคือผู้ชนะ", "en": "The guess is false. The loyal ones win."}
+    }
+  }
+}
